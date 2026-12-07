@@ -147,21 +147,84 @@ Category: ${activeAnalysis.scamCategory}
 Summary: ${activeAnalysis.summary}
 Recommended Action: ${activeAnalysis.safeActions[0] ?? 'Verify independently'}
 `;
-    try {
-      await navigator.clipboard.writeText(summaryText);
-      setSavedNotice('Copied findings to clipboard!');
-    } catch {
-      setSavedNotice('Failed to copy to clipboard.');
+
+    if (navigator.share) {
+      try {
+        await navigator.share({
+          title: `CyberRaksha Threat Report (${activeAnalysis.code})`,
+          text: summaryText,
+        });
+        setSavedNotice('Shared report successfully!');
+        return;
+      } catch (err) {
+        if ((err as Error)?.name === 'AbortError') return;
+      }
     }
+
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(summaryText);
+        setSavedNotice('Copied findings to clipboard!');
+        return;
+      }
+    } catch {
+      // fallback
+    }
+
+    try {
+      const textarea = document.createElement('textarea');
+      textarea.value = summaryText;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+      const successful = document.execCommand('copy');
+      document.body.removeChild(textarea);
+      if (successful) {
+        setSavedNotice('Copied findings to clipboard!');
+        return;
+      }
+    } catch {
+      // fallback
+    }
+
+    window.prompt('Copy threat report text:', summaryText);
+    setSavedNotice('Report displayed for copying.');
   };
 
   const handleCopyOriginalMessage = async () => {
+    const msg = activeAnalysis.fullMessage;
     try {
-      await navigator.clipboard.writeText(activeAnalysis.fullMessage);
-      setSavedNotice('Copied original message to clipboard!');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(msg);
+        setSavedNotice('Copied original message to clipboard!');
+        return;
+      }
     } catch {
-      setSavedNotice('Failed to copy message.');
+      // fallback
     }
+
+    try {
+      const textarea = document.createElement('textarea');
+      textarea.value = msg;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+      const successful = document.execCommand('copy');
+      document.body.removeChild(textarea);
+      if (successful) {
+        setSavedNotice('Copied original message to clipboard!');
+        return;
+      }
+    } catch {
+      // fallback
+    }
+
+    window.prompt('Copy original message:', msg);
+    setSavedNotice('Message displayed for copying.');
   };
 
   return (
