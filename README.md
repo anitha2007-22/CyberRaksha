@@ -51,3 +51,33 @@ CyberRaksha is an advanced AI-powered digital safety and scam analysis workspace
    ```bash
    npm run dev
    ```
+
+---
+
+## ☁️ Deploying on Render
+
+To deploy CyberRaksha as a Web Service on [Render](https://render.com):
+
+1. **Create a New Web Service**:
+   - Push your repository to GitHub / GitLab.
+   - In your Render Dashboard, click **New** > **Web Service** and connect your repository.
+
+2. **Configure Service Settings**:
+   - **Name**: `cyberraksha-app`
+   - **Environment**: `Node`
+   - **Build Command**: 
+     ```bash
+     npm install && npm run build
+     ```
+   - **Start Command**: 
+     ```bash
+     npm start
+     ```
+
+3. **Set Environment Variables**:
+   In the Render service settings under **Environment**, add:
+   - `GEMINI_API_KEY`: Your Gemini API key.
+   - `NODE_ENV`: `production`
+
+4. **Deploy**:
+   Click **Create Web Service**. Render will build and deploy your full-stack application automatically.
