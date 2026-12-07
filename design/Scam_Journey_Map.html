@@ -1,0 +1,431 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scam Journey Map — CyberRaksha</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="76815f4f5de254f8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#00677F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#00D1FF',
+        'on-primary-container': '#002B36',
+        'secondary': '#006B5F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#CCFBF1',
+        'on-secondary-container': '#004D40',
+        'tertiary': '#92400E',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FEF3C7',
+        'on-tertiary-container': '#78350F',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#991B1B',
+        'success': '#0F766E',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'danger': '#B91C1C',
+        'on-danger': '#FFFFFF',
+        'background': '#F8FAFC',
+        'on-background': '#0F172A',
+        'surface': '#F8FAFC',
+        'surface-dim': '#E2E8F0',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#FFFFFF',
+        'surface-container-high': '#E2E8F0',
+        'surface-container-highest': '#CBD5E1',
+        'on-surface': '#0F172A',
+        'surface-variant': '#E2E8F0',
+        'on-surface-variant': '#334155',
+        'outline': '#475569',
+        'outline-variant': '#CBD5E1',
+        'inverse-surface': '#0F172A',
+        'inverse-on-surface': '#F8FAFC',
+        'inverse-primary': '#4CD6FF',
+        'shadow': '#0F172A',
+        'scrim': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.96px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.64px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.72px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.56px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.42px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.22px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex">
+    <div id="sidebar-backdrop" onclick="toggleSidebar(false)" class="fixed inset-0 bg-scrim/60 z-40 hidden lg:hidden"></div>
+
+    <!-- Left Sidebar -->
+    <aside id="app-sidebar" aria-label="Application navigation" class="fixed inset-y-0 left-0 z-50 w-64 min-h-screen bg-surface-dim border-r border-outline-variant flex flex-col justify-between transform -translate-x-full lg:translate-x-0 lg:static transition-transform duration-surface-enter">
+      <div class="p-4 flex flex-col gap-6">
+        <div class="flex items-center justify-between px-2 pt-1">
+          <a href="../landing-page/LandingPage.html" class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded bg-primary-container text-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shield_lock</span>
+            </div>
+            <span class="font-headline text-title-lg text-on-surface">CyberRaksha</span>
+          </a>
+          <button type="button" onclick="toggleSidebar(false)" aria-label="Close navigation" class="lg:hidden text-on-surface-variant hover:text-primary">
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <nav class="flex flex-col gap-1">
+          <a href="../main-dashboard/MainDashboard.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+            <span>Overview</span>
+          </a>
+          <a href="../scam-scanner/ScamScanner.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">radar</span>
+            <span>Scam Scanner</span>
+          </a>
+          <a href="../scam-journey-map/ScamJourneyMap.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-surface-container-high text-primary border border-outline-variant font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">route</span>
+            <span>Scam Journey Map</span>
+          </a>
+          <a href="../safe-action-center/SafeActionCenter.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified_user</span>
+            <span>SafeAction Center</span>
+          </a>
+          <a href="../scam-case-manager/ScamCaseManager.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">folder_managed</span>
+            <span>Scam Cases</span>
+          </a>
+          <a href="../scam-pattern-intelligence/ScamPatternIntelligence.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">hub</span>
+            <span>Pattern Intelligence</span>
+          </a>
+          <a href="../safety-learning-center/SafetyLearningCenter.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+            <span>Safety Learning</span>
+          </a>
+          <a href="../analysis-history/AnalysisHistory.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">history</span>
+            <span>Analysis History</span>
+          </a>
+          <a href="../user-settings/UserSettings.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">settings</span>
+            <span>Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-4 border-t border-outline-variant flex items-center gap-3 px-2">
+        <div class="w-9 h-9 rounded-full bg-surface-container-high border border-outline-variant flex items-center justify-center text-primary font-headline text-title-md">AK</div>
+        <div>
+          <p class="font-title text-title-md text-on-surface">Ananya Krishnan</p>
+          <p class="font-body text-body-sm text-on-surface-variant">EN • தமிழ் • Tanglish</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-30 bg-surface/90 backdrop-blur-md border-b border-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <button type="button" onclick="toggleSidebar(true)" aria-label="Open navigation" class="lg:hidden p-2 rounded bg-surface-container-high border border-outline-variant text-on-surface">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+          <div>
+            <h1 class="font-headline text-headline-md text-on-surface">Scam Journey Map</h1>
+            <p class="font-body text-body-sm text-on-surface-variant">Five-stage manipulation &amp; intervention flow</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3">
+          <select id="journey-scenario" onchange="loadJourneyScenario(this.value)" aria-label="Select sample message journey" class="rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-label text-label-md px-3 py-2 focus:border-primary-container">
+            <option value="sbi">Sample 1: SBI KYC Tanglish (Full Evidence)</option>
+            <option value="partial">Sample 2: Ambiguous Forward (Partial Evidence)</option>
+          </select>
+        </div>
+      </header>
+
+      <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg py-gutter-lg flex flex-col gap-6">
+        <!-- Source Message Bar -->
+        <section class="bg-surface-container border border-outline-variant rounded-lg p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-primary">ANALYZED MESSAGE</span>
+            <p id="journey-msg" class="font-mono text-mono-md text-on-surface">
+              &#34;Dear Customer, unga SBI account KYC expired today. Update immediately within 2 hours or account will be blocked permanently: http://sbi-kyc-verify-in.co&#34;
+            </p>
+          </div>
+          <a href="../analysis-results/ExplainableAnalysisResults.html" class="shrink-0 inline-flex items-center gap-2 px-4 py-2 rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md hover:border-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">assessment</span>
+            <span>Full Results</span>
+          </a>
+        </section>
+
+        <!-- 5-Stage Horizontal Scam Journey Flow -->
+        <section aria-label="Five-stage Scam Journey visualization" class="grid grid-cols-1 xl:grid-cols-5 gap-4 items-stretch">
+          <!-- Stage 1: Impersonation -->
+          <article class="bg-surface-container border border-outline-variant rounded-lg p-4 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span class="w-10 h-10 rounded bg-surface-container-high border border-outline-variant flex items-center justify-center text-primary">
+                  <span class="material-symbols-outlined" aria-hidden="true">badge</span>
+                </span>
+                <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-tertiary-container text-on-tertiary-container font-label text-label-sm">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">warning</span>
+                  <span id="s1-risk">High Signal</span>
+                </span>
+              </div>
+              <div>
+                <p class="font-mono text-mono-sm text-primary">STAGE 1 →</p>
+                <h2 class="font-headline text-title-md text-on-surface">Impersonation</h2>
+                <p id="s1-desc" class="font-body text-body-sm text-on-surface-variant mt-1">Pretends to represent State Bank of India (SBI) customer compliance team.</p>
+              </div>
+              <div class="bg-surface-container-lowest border border-outline-variant rounded p-3">
+                <p class="font-label text-label-sm text-outline">Extracted Evidence</p>
+                <p id="s1-ev" class="font-mono text-mono-sm text-on-surface mt-1">&#34;unga SBI account KYC&#34;</p>
+              </div>
+            </div>
+            <div>
+              <button type="button" onclick="toggleStageDetail(&#39;d1&#39;, this)" aria-expanded="false" class="w-full flex items-center justify-between px-3 py-2 rounded bg-surface-container-low border border-outline-variant font-label text-label-md text-primary hover:border-primary">
+                <span>Expand Details</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+              </button>
+              <div id="d1" class="hidden mt-2 p-3 rounded bg-surface-container-low font-body text-body-sm text-on-surface-variant">
+                Official banks use registered sender IDs and verified portals, never unverified third-party domains.
+              </div>
+            </div>
+          </article>
+
+          <!-- Stage 2: Psychological Pressure -->
+          <article class="bg-surface-container border border-outline-variant rounded-lg p-4 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span class="w-10 h-10 rounded bg-surface-container-high border border-outline-variant flex items-center justify-center text-warning">
+                  <span class="material-symbols-outlined" aria-hidden="true">timer</span>
+                </span>
+                <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-tertiary-container text-on-tertiary-container font-label text-label-sm">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">warning</span>
+                  <span id="s2-risk">Urgency + Fear</span>
+                </span>
+              </div>
+              <div>
+                <p class="font-mono text-mono-sm text-warning">STAGE 2 →</p>
+                <h2 class="font-headline text-title-md text-on-surface">Psychological Pressure</h2>
+                <p id="s2-desc" class="font-body text-body-sm text-on-surface-variant mt-1">Creates panic via a 2-hour deadline and threat of permanent account block.</p>
+              </div>
+              <div class="bg-surface-container-lowest border border-outline-variant rounded p-3">
+                <p class="font-label text-label-sm text-outline">Extracted Evidence</p>
+                <p id="s2-ev" class="font-mono text-mono-sm text-on-surface mt-1">&#34;within 2 hours or account will be blocked&#34;</p>
+              </div>
+            </div>
+            <div>
+              <button type="button" onclick="toggleStageDetail(&#39;d2&#39;, this)" aria-expanded="false" class="w-full flex items-center justify-between px-3 py-2 rounded bg-surface-container-low border border-outline-variant font-label text-label-md text-primary hover:border-primary">
+                <span>Expand Details</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+              </button>
+              <div id="d2" class="hidden mt-2 p-3 rounded bg-surface-container-low font-body text-body-sm text-on-surface-variant">
+                Urgency compresses decision time so victims skip checking their official banking app.
+              </div>
+            </div>
+          </article>
+
+          <!-- Stage 3: Requested Action -->
+          <article class="bg-surface-container border border-outline-variant rounded-lg p-4 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span class="w-10 h-10 rounded bg-surface-container-high border border-outline-variant flex items-center justify-center text-danger">
+                  <span class="material-symbols-outlined" aria-hidden="true">link</span>
+                </span>
+                <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label text-label-sm">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">error</span>
+                  <span id="s3-risk">Critical Action</span>
+                </span>
+              </div>
+              <div>
+                <p class="font-mono text-mono-sm text-danger">STAGE 3 →</p>
+                <h2 class="font-headline text-title-md text-on-surface">Requested Action</h2>
+                <p id="s3-desc" class="font-body text-body-sm text-on-surface-variant mt-1">Pushes user to open an unencrypted HTTP lookalike link to &#34;update KYC&#34;.</p>
+              </div>
+              <div class="bg-surface-container-lowest border border-outline-variant rounded p-3">
+                <p class="font-label text-label-sm text-outline">Extracted Evidence</p>
+                <p id="s3-ev" class="font-mono text-mono-sm text-danger mt-1">&#34;http://sbi-kyc-verify-in.co&#34;</p>
+              </div>
+            </div>
+            <div>
+              <button type="button" onclick="toggleStageDetail(&#39;d3&#39;, this)" aria-expanded="false" class="w-full flex items-center justify-between px-3 py-2 rounded bg-surface-container-low border border-outline-variant font-label text-label-md text-primary hover:border-primary">
+                <span>Expand Details</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+              </button>
+              <div id="d3" class="hidden mt-2 p-3 rounded bg-surface-container-low font-body text-body-sm text-on-surface-variant">
+                Lookalike domains often mimic login screens to capture customer IDs, passwords, and OTPs.
+              </div>
+            </div>
+          </article>
+
+          <!-- Stage 4: Potential Harm -->
+          <article class="bg-surface-container border border-outline-variant rounded-lg p-4 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span class="w-10 h-10 rounded bg-surface-container-high border border-outline-variant flex items-center justify-center text-danger">
+                  <span class="material-symbols-outlined" aria-hidden="true">account_balance_wallet</span>
+                </span>
+                <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label text-label-sm">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">gpp_maybe</span>
+                  <span id="s4-risk">Severe Impact</span>
+                </span>
+              </div>
+              <div>
+                <p class="font-mono text-mono-sm text-danger">STAGE 4 →</p>
+                <h2 class="font-headline text-title-md text-on-surface">Potential Harm</h2>
+                <p id="s4-desc" class="font-body text-body-sm text-on-surface-variant mt-1">Account takeover, unauthorized fund transfers, and identity data exposure.</p>
+              </div>
+              <div class="bg-surface-container-lowest border border-outline-variant rounded p-3">
+                <p class="font-label text-label-sm text-outline">Risk Pathway</p>
+                <p id="s4-ev" class="font-mono text-mono-sm text-on-surface mt-1">Phishing form → OTP capture → Unauthorized debit</p>
+              </div>
+            </div>
+            <div>
+              <button type="button" onclick="toggleStageDetail(&#39;d4&#39;, this)" aria-expanded="false" class="w-full flex items-center justify-between px-3 py-2 rounded bg-surface-container-low border border-outline-variant font-label text-label-md text-primary hover:border-primary">
+                <span>Expand Details</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+              </button>
+              <div id="d4" class="hidden mt-2 p-3 rounded bg-surface-container-low font-body text-body-sm text-on-surface-variant">
+                Once credentials and OTPs are entered, attackers can register a new device or drain linked accounts.
+              </div>
+            </div>
+          </article>
+
+          <!-- Stage 5: Safe Intervention -->
+          <article class="bg-surface-container border border-secondary rounded-lg p-5 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span class="w-10 h-10 rounded bg-secondary-container text-on-secondary-container flex items-center justify-center">
+                  <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
+                </span>
+                <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check_circle</span>
+                  <span>Safe Action</span>
+                </span>
+              </div>
+              <div>
+                <p class="font-mono text-mono-sm text-secondary">STAGE 5 ✓</p>
+                <h2 class="font-headline text-title-md text-secondary">Safe Intervention</h2>
+                <p id="s5-desc" class="font-body text-body-sm text-on-surface-variant mt-1">Ignore the link. Open the official SBI YONO app or visit a branch to verify KYC.</p>
+              </div>
+              <div class="bg-surface-container-lowest border border-secondary rounded p-3">
+                <p class="font-label text-label-sm text-secondary">Recommended Next Step</p>
+                <p id="s5-ev" class="font-mono text-mono-sm text-on-surface mt-1">Delete SMS • Verify in official app</p>
+              </div>
+            </div>
+            <div>
+              <a href="../safe-action-center/SafeActionCenter.html" class="w-full flex items-center justify-center gap-2 px-3 py-2 rounded bg-secondary-container text-on-secondary-container font-label text-label-md hover:opacity-90">
+                <span>Open SafeAction Center</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    function toggleSidebar(open) {
+      document.getElementById('app-sidebar').classList.toggle('-translate-x-full', !open);
+      document.getElementById('sidebar-backdrop').classList.toggle('hidden', !open);
+    }
+
+    function toggleStageDetail(id, btn) {
+      const el = document.getElementById(id);
+      const isHidden = el.classList.contains('hidden');
+      el.classList.toggle('hidden', !isHidden);
+      btn.setAttribute('aria-expanded', String(isHidden));
+    }
+
+    function loadJourneyScenario(val) {
+      if (val === 'partial') {
+        document.getElementById('journey-msg').textContent = '"Hi, please call me back on this number regarding your pending courier parcel."';
+        document.getElementById('s1-desc').textContent = 'Not established — no specific courier brand or verified sender identity is named.';
+        document.getElementById('s1-ev').textContent = 'Not established';
+        document.getElementById('s1-risk').textContent = 'Uncertain';
+        document.getElementById('s2-desc').textContent = 'Not established — no explicit deadline, threat, or reward bait is present.';
+        document.getElementById('s2-ev').textContent = 'Not established';
+        document.getElementById('s2-risk').textContent = 'Low Signal';
+        document.getElementById('s3-desc').textContent = 'Requests a callback to an unknown phone number.';
+        document.getElementById('s3-ev').textContent = '"call me back on this number"';
+        document.getElementById('s3-risk').textContent = 'Medium Signal';
+        document.getElementById('s4-desc').textContent = 'Potential voice phishing (vishing) if caller asks for OTP or delivery fee.';
+        document.getElementById('s4-ev').textContent = 'Not established until call occurs';
+        document.getElementById('s5-desc').textContent = 'Check your courier tracking number directly on the official courier website.';
+        document.getElementById('s5-ev').textContent = 'Verify independently first';
+      } else {
+        window.location.reload();
+      }
+    }
+  </script>
+
+
+</body></html>

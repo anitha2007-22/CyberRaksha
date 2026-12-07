@@ -1,0 +1,409 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberRaksha — Decode the Threat. Understand the Risk. Act Safely.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="76815f4f5de254f8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#00677F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#00D1FF',
+        'on-primary-container': '#002B36',
+        'secondary': '#006B5F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#CCFBF1',
+        'on-secondary-container': '#004D40',
+        'tertiary': '#92400E',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FEF3C7',
+        'on-tertiary-container': '#78350F',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#991B1B',
+        'success': '#0F766E',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'danger': '#B91C1C',
+        'on-danger': '#FFFFFF',
+        'background': '#F8FAFC',
+        'on-background': '#0F172A',
+        'surface': '#F8FAFC',
+        'surface-dim': '#E2E8F0',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#FFFFFF',
+        'surface-container-high': '#E2E8F0',
+        'surface-container-highest': '#CBD5E1',
+        'on-surface': '#0F172A',
+        'surface-variant': '#E2E8F0',
+        'on-surface-variant': '#334155',
+        'outline': '#475569',
+        'outline-variant': '#CBD5E1',
+        'inverse-surface': '#0F172A',
+        'inverse-on-surface': '#F8FAFC',
+        'inverse-primary': '#4CD6FF',
+        'shadow': '#0F172A',
+        'scrim': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.96px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.64px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.72px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.56px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.42px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.22px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+  <div class="min-h-screen flex flex-col">
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-surface/90 backdrop-blur-md border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-4">
+        <a href="LandingPage.html" class="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-container rounded">
+          <div class="w-9 h-9 rounded bg-primary-container text-on-primary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">shield_lock</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-on-surface tracking-tight">CyberRaksha</span>
+            <span class="font-label text-label-sm text-primary">Scam Journey Intelligence</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+          <a href="#how-it-works" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">How It Works</a>
+          <a href="#journey-showcase" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Scam Journey</a>
+          <a href="#languages" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Languages</a>
+          <a href="#privacy" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Privacy</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="../authentication/Authentication.html" class="hidden sm:inline-flex items-center px-4 py-2 rounded bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-lg hover:border-primary transition-colors duration-state-change">
+            Sign In
+          </a>
+          <a href="../scam-scanner/ScamScanner.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-5 py-2 sm:py-2.5 rounded bg-primary-container text-on-primary-container font-label text-label-md sm:text-label-lg whitespace-nowrap hover:bg-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">radar</span>
+            <span data-design-text-token="label-lg">Analyze a Message</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section class="relative overflow-hidden border-b border-outline-variant bg-surface-dim">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-section lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-6 flex flex-col gap-6">
+            <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-surface-container-high border border-outline-variant">
+              <span class="w-2 h-2 rounded-full bg-secondary" aria-hidden="true"></span>
+              <span class="font-label text-label-md text-secondary">Decode the Threat. Understand the Risk. Act Safely.</span>
+            </div>
+
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              Don&#39;t Just Detect Scams. Understand Their Journey.
+            </h1>
+
+            <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+              CyberRaksha is an intelligent, multilingual digital safety platform that breaks down suspicious messages and screenshots into clear, evidence-backed stages—showing who is impersonated, how pressure is applied, and what safe step to take next.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="../scam-scanner/ScamScanner.html" class="inline-flex items-center gap-2 px-6 py-3 rounded bg-primary-container text-on-primary-container font-label text-label-lg hover:bg-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">document_scanner</span>
+                <span>Analyze a Message</span>
+              </a>
+              <a href="#how-it-works" class="inline-flex items-center gap-2 px-6 py-3 rounded bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-lg hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">play_circle</span>
+                <span>Explore How It Works</span>
+              </a>
+            </div>
+
+            <div class="grid grid-cols-3 gap-4 pt-4 border-t border-outline-variant">
+              <div>
+                <p class="font-headline text-headline-sm text-primary tabular-nums">5 Stages</p>
+                <p class="font-body text-body-sm text-on-surface-variant">Explainable Scam Journey</p>
+              </div>
+              <div>
+                <p class="font-headline text-headline-sm text-secondary tabular-nums">3 Languages</p>
+                <p class="font-body text-body-sm text-on-surface-variant">EN, Tamil &amp; Tanglish</p>
+              </div>
+              <div>
+                <p class="font-headline text-headline-sm text-on-surface tabular-nums">Zero Storage</p>
+                <p class="font-body text-body-sm text-on-surface-variant">Privacy-first analysis</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Product Preview -->
+          <div class="lg:col-span-6">
+            <div class="bg-surface-container border border-outline-variant rounded-lg p-6 flex flex-col gap-5">
+              <div class="flex items-center justify-between gap-4 border-b border-outline-variant pb-4">
+                <div class="flex items-center gap-3">
+                  <span class="material-symbols-outlined text-primary-container" aria-hidden="true">troubleshoot</span>
+                  <div>
+                    <h2 class="font-title text-title-lg text-on-surface">Live Sample Analysis Preview</h2>
+                    <p class="font-mono text-mono-sm text-on-surface-variant">Detected: Tamil-English • Banking KYC</p>
+                  </div>
+                </div>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-error-container text-on-error-container font-label text-label-sm">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">gpp_maybe</span>
+                  <span>High Risk • 86/100</span>
+                </span>
+              </div>
+
+              <div class="bg-surface-container-lowest border border-outline-variant rounded p-4 font-mono text-mono-md text-on-surface-variant leading-relaxed">
+                &#34;Dear Customer, unga <span class="bg-error-container text-on-error-container px-1 rounded-sm">SBI account KYC expired today</span>. Update immediately within <span class="bg-tertiary-container text-on-tertiary-container px-1 rounded-sm">2 hours</span> or account will be blocked: <span class="text-danger underline">http://sbi-kyc-verify-in.co</span>&#34;
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-5 gap-2">
+                <div class="bg-surface-container-low border border-outline-variant rounded p-3 flex flex-col gap-1">
+                  <span class="material-symbols-outlined text-warning text-title-md" aria-hidden="true">badge</span>
+                  <span class="font-label text-label-sm text-on-surface">1. Impersonation</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Spoofs SBI Bank</span>
+                </div>
+                <div class="bg-surface-container-low border border-outline-variant rounded p-3 flex flex-col gap-1">
+                  <span class="material-symbols-outlined text-warning text-title-md" aria-hidden="true">timer</span>
+                  <span class="font-label text-label-sm text-on-surface">2. Pressure</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">2-hour block threat</span>
+                </div>
+                <div class="bg-surface-container-low border border-outline-variant rounded p-3 flex flex-col gap-1">
+                  <span class="material-symbols-outlined text-danger text-title-md" aria-hidden="true">link</span>
+                  <span class="font-label text-label-sm text-on-surface">3. Action</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Click unverified URL</span>
+                </div>
+                <div class="bg-surface-container-low border border-outline-variant rounded p-3 flex flex-col gap-1">
+                  <span class="material-symbols-outlined text-danger text-title-md" aria-hidden="true">account_balance_wallet</span>
+                  <span class="font-label text-label-sm text-on-surface">4. Harm</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Credential &amp; OTP theft</span>
+                </div>
+                <div class="bg-surface-container-low border border-secondary rounded p-3 flex flex-col gap-1">
+                  <span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">verified_user</span>
+                  <span class="font-label text-label-sm text-secondary">5. Safe Step</span>
+                  <span class="font-body text-body-sm text-on-surface-variant">Use official YONO app</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between pt-2">
+                <span class="font-body text-body-sm text-on-surface-variant">Confidence: 89% • Evidence-based explanation</span>
+                <a href="../scam-journey-map/ScamJourneyMap.html" class="font-label text-label-md text-primary hover:underline inline-flex items-center gap-1">
+                  <span>Inspect Full Journey</span>
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works -->
+      <section id="how-it-works" class="max-w-7xl mx-auto px-gutter-lg py-section">
+        <div class="flex flex-col gap-2 mb-10">
+          <h2 class="font-headline text-headline-lg text-on-surface">How CyberRaksha Works</h2>
+          <p class="font-body text-body-lg text-on-surface-variant max-w-prose">From a suspicious screenshot or forwarded text to a transparent, actionable safety plan in seconds.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="bg-surface-container border border-outline-variant rounded-md p-6 flex flex-col gap-3">
+            <div class="w-10 h-10 rounded bg-surface-container-high border border-outline-variant flex items-center justify-center text-primary">
+              <span class="material-symbols-outlined" aria-hidden="true">upload_file</span>
+            </div>
+            <h3 class="font-title text-title-lg text-on-surface">1. Paste Message or Upload Screenshot</h3>
+            <p class="font-body text-body-md text-on-surface-variant">Submit SMS, WhatsApp forwards, emails, or screenshots. Built-in OCR extracts text and lets you review or edit before scanning.</p>
+          </article>
+
+          <article class="bg-surface-container border border-outline-variant rounded-md p-6 flex flex-col gap-3">
+            <div class="w-10 h-10 rounded bg-surface-container-high border border-outline-variant flex items-center justify-center text-warning">
+              <span class="material-symbols-outlined" aria-hidden="true">psychology</span>
+            </div>
+            <h3 class="font-title text-title-lg text-on-surface">2. Map the 5-Stage Scam Journey</h3>
+            <p class="font-body text-body-md text-on-surface-variant">Instead of a black-box score, CyberRaksha isolates impersonation cues, psychological pressure tactics, requested actions, and potential harm.</p>
+          </article>
+
+          <article class="bg-surface-container border border-outline-variant rounded-md p-6 flex flex-col gap-3">
+            <div class="w-10 h-10 rounded bg-surface-container-high border border-outline-variant flex items-center justify-center text-secondary">
+              <span class="material-symbols-outlined" aria-hidden="true">health_and_safety</span>
+            </div>
+            <h3 class="font-title text-title-lg text-on-surface">3. Follow Safe Intervention Steps</h3>
+            <p class="font-body text-body-md text-on-surface-variant">Receive practical verification checklists and incident documentation tools—without exaggerated promises of automatic fund recovery.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Scam Journey Intelligence Showcase -->
+      <section id="journey-showcase" class="bg-surface-container-low border-y border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-section">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+            <div>
+              <h2 class="font-headline text-headline-lg text-on-surface">Scam Journey Intelligence</h2>
+              <p class="font-body text-body-lg text-on-surface-variant max-w-prose mt-2">Every suspicious message follows a predictable manipulation arc. Visualizing all five stages helps users spot the trap before acting.</p>
+            </div>
+            <a href="../scam-journey-map/ScamJourneyMap.html" class="inline-flex items-center gap-2 px-4 py-2 rounded bg-surface-container-high border border-outline-variant text-primary font-label text-label-lg hover:border-primary transition-colors duration-state-change self-start">
+              <span>Open Interactive Journey Map</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+            <div class="bg-surface-container border border-outline-variant rounded-md p-5 flex flex-col gap-2">
+              <span class="font-mono text-mono-sm text-primary">STAGE 01</span>
+              <h3 class="font-title text-title-lg text-on-surface">Impersonation</h3>
+              <p class="font-body text-body-sm text-on-surface-variant">Identifies which bank, courier, government agency, or employer the sender pretends to represent.</p>
+            </div>
+            <div class="bg-surface-container border border-outline-variant rounded-md p-5 flex flex-col gap-2">
+              <span class="font-mono text-mono-sm text-warning">STAGE 02</span>
+              <h3 class="font-title text-title-lg text-on-surface">Psychological Pressure</h3>
+              <p class="font-body text-body-sm text-on-surface-variant">Surfaces artificial urgency, account-freeze fear, reward bait, or authority intimidation.</p>
+            </div>
+            <div class="bg-surface-container border border-outline-variant rounded-md p-5 flex flex-col gap-2">
+              <span class="font-mono text-mono-sm text-danger">STAGE 03</span>
+              <h3 class="font-title text-title-lg text-on-surface">Requested Action</h3>
+              <p class="font-body text-body-sm text-on-surface-variant">Pinpoints what the message pushes you to do: click a link, share an OTP, or install an APK.</p>
+            </div>
+            <div class="bg-surface-container border border-outline-variant rounded-md p-5 flex flex-col gap-2">
+              <span class="font-mono text-mono-sm text-danger">STAGE 04</span>
+              <h3 class="font-title text-title-lg text-on-surface">Potential Harm</h3>
+              <p class="font-body text-body-sm text-on-surface-variant">Explains concrete downstream risks such as credential harvesting or unauthorized UPI mandates.</p>
+            </div>
+            <div class="bg-surface-container border border-secondary rounded-md p-5 flex flex-col gap-2">
+              <span class="font-mono text-mono-sm text-secondary">STAGE 05</span>
+              <h3 class="font-title text-title-lg text-secondary">Safe Intervention</h3>
+              <p class="font-body text-body-sm text-on-surface-variant">Provides calm, verifiable next steps using official apps and independent contact channels.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Supported Languages & Privacy -->
+      <section id="languages" class="max-w-7xl mx-auto px-gutter-lg py-section grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div class="bg-surface-container border border-outline-variant rounded-lg p-8 flex flex-col gap-5">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-primary-container" aria-hidden="true">translate</span>
+            <h2 class="font-headline text-headline-md text-on-surface">Multilingual Threat Comprehension</h2>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant">Scammers adapt to regional idioms and code-mixed messaging. CyberRaksha supports full analysis across three language modes:</p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="bg-surface-container-low border border-outline-variant rounded p-4">
+              <p class="font-title text-title-md text-on-surface">English</p>
+              <p class="font-body text-body-sm text-on-surface-variant mt-1">Global phishing, job offers, and bank alerts.</p>
+            </div>
+            <div class="bg-surface-container-low border border-outline-variant rounded p-4">
+              <p class="font-title text-title-md text-on-surface">Tamil (தமிழ்)</p>
+              <p class="font-body text-body-sm text-on-surface-variant mt-1">Native Tamil script SMS and WhatsApp forwards.</p>
+            </div>
+            <div class="bg-surface-container-low border border-outline-variant rounded p-4">
+              <p class="font-title text-title-md text-on-surface">Tamil-English</p>
+              <p class="font-body text-body-sm text-on-surface-variant mt-1">Code-mixed Tanglish messages like &#34;unga KYC update pannunga&#34;.</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="privacy" class="bg-surface-container border border-outline-variant rounded-lg p-8 flex flex-col gap-5">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-secondary" aria-hidden="true">verified_user</span>
+            <h2 class="font-headline text-headline-md text-on-surface">Privacy &amp; Honest Transparency</h2>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant">Designed for citizen safety without invasive tracking or false promises:</p>
+          <ul class="flex flex-col gap-3 font-body text-body-md text-on-surface-variant">
+            <li class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-secondary text-title-lg" aria-hidden="true">check_circle</span>
+              <span>Explicit uncertainty labeling: if evidence is missing, CyberRaksha states &#34;Not established&#34; instead of guessing.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-secondary text-title-lg" aria-hidden="true">check_circle</span>
+              <span>User-controlled history and local case notes with one-click deletion.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-secondary text-title-lg" aria-hidden="true">check_circle</span>
+              <span>Clear boundaries: provides safety guidance and structured incident summaries, never claiming automatic fund recovery.</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="material-symbols-outlined text-primary" aria-hidden="true">shield_lock</span>
+          <span class="font-headline text-title-md text-on-surface">CyberRaksha</span>
+          <span class="font-body text-body-sm text-on-surface-variant">• Prototype UI/UX Demonstration</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-6 font-label text-label-md text-on-surface-variant">
+          <a href="../main-dashboard/MainDashboard.html" class="hover:text-primary transition-colors">Dashboard</a>
+          <a href="../scam-scanner/ScamScanner.html" class="hover:text-primary transition-colors">Scam Scanner</a>
+          <a href="../safe-action-center/SafeActionCenter.html" class="hover:text-primary transition-colors">SafeAction Center</a>
+          <a href="mailto:support@cyberraksha.in" class="hover:text-primary transition-colors">support@cyberraksha.in</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>

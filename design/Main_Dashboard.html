@@ -1,0 +1,465 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Overview — CyberRaksha</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="76815f4f5de254f8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#00677F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#00D1FF',
+        'on-primary-container': '#002B36',
+        'secondary': '#006B5F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#CCFBF1',
+        'on-secondary-container': '#004D40',
+        'tertiary': '#92400E',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FEF3C7',
+        'on-tertiary-container': '#78350F',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#991B1B',
+        'success': '#0F766E',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'danger': '#B91C1C',
+        'on-danger': '#FFFFFF',
+        'background': '#F8FAFC',
+        'on-background': '#0F172A',
+        'surface': '#F8FAFC',
+        'surface-dim': '#E2E8F0',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#FFFFFF',
+        'surface-container-high': '#E2E8F0',
+        'surface-container-highest': '#CBD5E1',
+        'on-surface': '#0F172A',
+        'surface-variant': '#E2E8F0',
+        'on-surface-variant': '#334155',
+        'outline': '#475569',
+        'outline-variant': '#CBD5E1',
+        'inverse-surface': '#0F172A',
+        'inverse-on-surface': '#F8FAFC',
+        'inverse-primary': '#4CD6FF',
+        'shadow': '#0F172A',
+        'scrim': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.96px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.64px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.72px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.56px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.42px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.22px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex">
+    <!-- Mobile Drawer Backdrop -->
+    <div id="sidebar-backdrop" onclick="toggleSidebar(false)" class="fixed inset-0 bg-scrim/60 z-40 hidden lg:hidden"></div>
+
+    <!-- Left Sidebar -->
+    <aside id="app-sidebar" aria-label="Application navigation" class="fixed inset-y-0 left-0 z-50 w-64 min-h-screen bg-surface-dim border-r border-outline-variant flex flex-col justify-between transform -translate-x-full lg:translate-x-0 lg:static transition-transform duration-surface-enter">
+      <div class="p-4 flex flex-col gap-6">
+        <div class="flex items-center justify-between px-2 pt-1">
+          <a href="../landing-page/LandingPage.html" class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded bg-primary-container text-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shield_lock</span>
+            </div>
+            <span class="font-headline text-title-lg text-on-surface">CyberRaksha</span>
+          </a>
+          <button type="button" onclick="toggleSidebar(false)" aria-label="Close navigation" class="lg:hidden text-on-surface-variant hover:text-primary">
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <nav class="flex flex-col gap-1">
+          <a href="../main-dashboard/MainDashboard.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-surface-container-high text-primary border border-outline-variant font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+            <span>Overview</span>
+          </a>
+          <a href="../scam-scanner/ScamScanner.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">radar</span>
+            <span>Scam Scanner</span>
+          </a>
+          <a href="../scam-journey-map/ScamJourneyMap.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">route</span>
+            <span>Scam Journey Map</span>
+          </a>
+          <a href="../safe-action-center/SafeActionCenter.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified_user</span>
+            <span>SafeAction Center</span>
+          </a>
+          <a href="../scam-case-manager/ScamCaseManager.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">folder_managed</span>
+            <span>Scam Cases</span>
+          </a>
+          <a href="../scam-pattern-intelligence/ScamPatternIntelligence.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">hub</span>
+            <span>Pattern Intelligence</span>
+          </a>
+          <a href="../safety-learning-center/SafetyLearningCenter.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+            <span>Safety Learning</span>
+          </a>
+          <a href="../analysis-history/AnalysisHistory.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">history</span>
+            <span>Analysis History</span>
+          </a>
+          <a href="../user-settings/UserSettings.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">settings</span>
+            <span>Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-4 border-t border-outline-variant flex flex-col gap-3">
+        <div class="flex items-center gap-3 px-2">
+          <div class="w-9 h-9 rounded-full bg-surface-container-high border border-outline-variant flex items-center justify-center text-primary font-headline text-title-md">AK</div>
+          <div class="min-w-0">
+            <p class="font-title text-title-md text-on-surface">Ananya Krishnan</p>
+            <p class="font-body text-body-sm text-on-surface-variant">EN • தமிழ் • Tanglish</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-30 bg-surface/90 backdrop-blur-md border-b border-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <button type="button" onclick="toggleSidebar(true)" aria-label="Open navigation" class="lg:hidden p-2 rounded bg-surface-container-high border border-outline-variant text-on-surface">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+          <div>
+            <h1 class="font-headline text-headline-md text-on-surface">Overview</h1>
+            <p class="font-body text-body-sm text-on-surface-variant">Prototype Workspace • Sample Safety Telemetry</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="../scam-scanner/ScamScanner.html" class="inline-flex items-center gap-2 px-4 py-2 rounded bg-primary-container text-on-primary-container font-label text-label-lg hover:bg-primary transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">radar</span>
+            <span>Scan a Message</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg py-gutter-lg flex flex-col gap-8">
+        <!-- Welcome Banner -->
+        <section class="bg-surface-container border border-outline-variant rounded-lg p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <h2 class="font-headline text-headline-lg text-on-surface">Welcome back, Ananya</h2>
+            <p class="font-body text-body-md text-on-surface-variant mt-1">Review recent threat analyses, inspect Scam Journey patterns, or scan a new suspicious message.</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <a href="../scam-journey-map/ScamJourneyMap.html" class="inline-flex items-center gap-2 px-4 py-2 rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-lg hover:border-primary transition-colors">
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">route</span>
+              <span>Latest Scam Journey</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- KPI Metrics -->
+        <section aria-label="Key safety metrics" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-md p-5 flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Total Analyses</span>
+              <span class="material-symbols-outlined text-primary" aria-hidden="true">analytics</span>
+            </div>
+            <p class="font-headline text-display-md-mobile text-on-surface tabular-nums">142</p>
+            <p class="font-body text-body-sm text-secondary">+14 this week (sample data)</p>
+          </article>
+
+          <article class="bg-surface-container border border-outline-variant rounded-md p-5 flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-on-surface-variant">High-Risk Detected</span>
+              <span class="material-symbols-outlined text-danger" aria-hidden="true">gpp_maybe</span>
+            </div>
+            <p class="font-headline text-display-md-mobile text-on-surface tabular-nums">28</p>
+            <p class="font-body text-body-sm text-error">19.7% flagged High or Critical</p>
+          </article>
+
+          <article class="bg-surface-container border border-outline-variant rounded-md p-5 flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-on-surface-variant">Recent Activity</span>
+              <span class="material-symbols-outlined text-warning" aria-hidden="true">schedule</span>
+            </div>
+            <p class="font-headline text-display-md-mobile text-on-surface tabular-nums">6</p>
+            <p class="font-body text-body-sm text-on-surface-variant">Messages scanned in last 24h</p>
+          </article>
+
+          <article class="bg-surface-container border border-outline-variant rounded-md p-5 flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-on-surface-variant">Open Scam Cases</span>
+              <span class="material-symbols-outlined text-secondary" aria-hidden="true">folder_open</span>
+            </div>
+            <p class="font-headline text-display-md-mobile text-on-surface tabular-nums">3</p>
+            <p class="font-body text-body-sm text-on-surface-variant">2 reviewing • 1 open</p>
+          </article>
+        </section>
+
+        <!-- Quick Actions -->
+        <section aria-label="Quick actions" class="flex flex-col gap-4">
+          <h2 class="font-headline text-headline-sm text-on-surface">Quick Actions</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+            <a href="../scam-scanner/ScamScanner.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-3 hover:bg-surface-container-high hover:border-primary transition-colors">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-primary-container" aria-hidden="true">subject</span>
+                <span class="material-symbols-outlined text-outline" aria-hidden="true">arrow_forward</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Scan a Message</h3>
+                <p class="font-body text-body-sm text-on-surface-variant mt-1" data-design-text-token="body-sm">Analyze suspicious SMS, WhatsApp, or email text.</p>
+              </div>
+            </a>
+
+            <a href="../scam-scanner/ScamScanner.html?mode=screenshot" class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-3 hover:bg-surface-container-high hover:border-primary transition-colors">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-primary-container" aria-hidden="true">screenshot_monitor</span>
+                <span class="material-symbols-outlined text-outline" aria-hidden="true">arrow_forward</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-lg text-on-surface">Analyze a Screenshot</h3>
+                <p class="font-body text-body-sm text-on-surface-variant mt-1">Extract OCR text from chat or payment screenshots.</p>
+              </div>
+            </a>
+
+            <a href="../scam-case-manager/ScamCaseManager.html" class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-3 hover:bg-surface-container-high hover:border-primary transition-colors">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-warning" aria-hidden="true">folder_managed</span>
+                <span class="material-symbols-outlined text-outline" aria-hidden="true">arrow_forward</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-lg text-on-surface">View Scam Cases</h3>
+                <p class="font-body text-body-sm text-on-surface-variant mt-1">Organize evidence timelines and incident summaries.</p>
+              </div>
+            </a>
+
+            <a href="../safety-learning-center/SafetyLearningCenter.html" class="bg-surface-container-low border border-outline-variant rounded-md p-5 flex flex-col gap-3 hover:bg-surface-container-high hover:border-secondary transition-colors">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-secondary" aria-hidden="true">school</span>
+                <span class="material-symbols-outlined text-outline" aria-hidden="true">arrow_forward</span>
+              </div>
+              <div>
+                <h3 class="font-title text-title-lg text-on-surface">Learn Digital Safety</h3>
+                <p class="font-body text-body-sm text-on-surface-variant mt-1">Practice spotting OTP, UPI, and job-offer traps.</p>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- Chart + Recent Alerts -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Risk Distribution Chart -->
+          <section class="lg:col-span-7 bg-surface-container border border-outline-variant rounded-md p-6 flex flex-col gap-5">
+            <div class="flex items-center justify-between">
+              <div>
+                <h2 class="font-headline text-headline-sm text-on-surface">Risk Distribution</h2>
+                <p class="font-body text-body-sm text-on-surface-variant">Breakdown of 142 sample analyses by severity</p>
+              </div>
+              <span class="font-mono text-mono-sm text-outline">DEMO DATA</span>
+            </div>
+
+            <div class="flex flex-col gap-4">
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between font-label text-label-md">
+                  <span class="flex items-center gap-2 text-secondary"><span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span> Low Risk</span>
+                  <span class="font-mono text-on-surface tabular-nums">64 (45%)</span>
+                </div>
+                <div class="h-3 w-full rounded-full bg-surface-container-lowest overflow-hidden">
+                  <div class="h-full bg-secondary rounded-full" style="width: 45%"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between font-label text-label-md">
+                  <span class="flex items-center gap-2 text-warning"><span class="material-symbols-outlined text-body-md" aria-hidden="true">warning</span> Medium Risk</span>
+                  <span class="font-mono text-on-surface tabular-nums">50 (35%)</span>
+                </div>
+                <div class="h-3 w-full rounded-full bg-surface-container-lowest overflow-hidden">
+                  <div class="h-full bg-tertiary-container rounded-full" style="width: 35%"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between font-label text-label-md">
+                  <span class="flex items-center gap-2 text-danger"><span class="material-symbols-outlined text-body-md" aria-hidden="true">error</span> High Risk</span>
+                  <span class="font-mono text-on-surface tabular-nums">20 (14%)</span>
+                </div>
+                <div class="h-3 w-full rounded-full bg-surface-container-lowest overflow-hidden">
+                  <div class="h-full bg-danger rounded-full" style="width: 14%"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between font-label text-label-md">
+                  <span class="flex items-center gap-2 text-error"><span class="material-symbols-outlined text-body-md" aria-hidden="true">gpp_maybe</span> Critical Risk</span>
+                  <span class="font-mono text-on-surface tabular-nums">8 (6%)</span>
+                </div>
+                <div class="h-3 w-full rounded-full bg-surface-container-lowest overflow-hidden">
+                  <div class="h-full bg-error-container rounded-full" style="width: 6%"></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Recent Alerts & Safety Tips -->
+          <section class="lg:col-span-5 bg-surface-container border border-outline-variant rounded-md p-6 flex flex-col gap-4">
+            <h2 class="font-headline text-headline-sm text-on-surface">Recent Alerts &amp; Safety Tips</h2>
+            <div class="flex flex-col gap-3">
+              <div class="bg-surface-container-low border border-outline-variant rounded p-4 flex items-start gap-3">
+                <span class="material-symbols-outlined text-warning shrink-0" aria-hidden="true">campaign</span>
+                <div>
+                  <p class="font-title text-title-md text-on-surface">Regional Tanglish KYC Wave</p>
+                  <p class="font-body text-body-sm text-on-surface-variant mt-0.5">Messages mixing Tamil &amp; English urge immediate PAN/KYC updates via shortened links.</p>
+                </div>
+              </div>
+              <div class="bg-surface-container-low border border-outline-variant rounded p-4 flex items-start gap-3">
+                <span class="material-symbols-outlined text-secondary shrink-0" aria-hidden="true">tips_and_updates</span>
+                <div>
+                  <p class="font-title text-title-md text-on-surface">Verify via Official Apps Only</p>
+                  <p class="font-body text-body-sm text-on-surface-variant mt-0.5">Never tap links inside SMS alerts. Open your bank&#39;s verified mobile app directly.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Recent Analysis History -->
+        <section class="bg-surface-container border border-outline-variant rounded-md p-6 flex flex-col gap-4">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-sm text-on-surface">Recent Analysis History</h2>
+            <a href="../analysis-history/AnalysisHistory.html" class="font-label text-label-md text-primary hover:underline">View All History</a>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-outline-variant font-label text-label-md text-on-surface-variant">
+                  <th class="py-3 pr-4">Message Snippet</th>
+                  <th class="py-3 px-4">Category</th>
+                  <th class="py-3 px-4">Language</th>
+                  <th class="py-3 px-4">Risk Level</th>
+                  <th class="py-3 pl-4 text-right">Action</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-outline-variant font-body text-body-md">
+                <tr>
+                  <td class="py-3.5 pr-4 text-on-surface">&#34;Unga SBI KYC expired today. Update in 2 hrs...&#34;</td>
+                  <td class="py-3.5 px-4 text-on-surface-variant">Banking Impersonation</td>
+                  <td class="py-3.5 px-4 text-on-surface-variant">Tamil-English</td>
+                  <td class="py-3.5 px-4">
+                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label text-label-sm">
+                      <span class="material-symbols-outlined text-body-sm" aria-hidden="true">gpp_maybe</span> High (86)
+                    </span>
+                  </td>
+                  <td class="py-3.5 pl-4 text-right"><a href="../analysis-results/ExplainableAnalysisResults.html" class="font-label text-label-md text-primary hover:underline">Inspect</a></td>
+                </tr>
+                <tr>
+                  <td class="py-3.5 pr-4 text-on-surface">&#34;Part-time data entry job ₹4,500/day, pay ₹499...&#34;</td>
+                  <td class="py-3.5 px-4 text-on-surface-variant">Job Advance-Fee</td>
+                  <td class="py-3.5 px-4 text-on-surface-variant">English</td>
+                  <td class="py-3.5 px-4">
+                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-tertiary-container text-on-tertiary-container font-label text-label-sm">
+                      <span class="material-symbols-outlined text-body-sm" aria-hidden="true">warning</span> Medium (62)
+                    </span>
+                  </td>
+                  <td class="py-3.5 pl-4 text-right"><a href="../analysis-results/ExplainableAnalysisResults.html" class="font-label text-label-md text-primary hover:underline">Inspect</a></td>
+                </tr>
+                <tr>
+                  <td class="py-3.5 pr-4 text-on-surface">&#34;உங்கள் பார்சல் டெலிவரி முகவரி உறுதிப்படுத்தவும்...&#34;</td>
+                  <td class="py-3.5 px-4 text-on-surface-variant">Courier Phishing</td>
+                  <td class="py-3.5 px-4 text-on-surface-variant">Tamil</td>
+                  <td class="py-3.5 px-4">
+                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-error-container text-on-error-container font-label text-label-sm">
+                      <span class="material-symbols-outlined text-body-sm" aria-hidden="true">gpp_maybe</span> Critical (92)
+                    </span>
+                  </td>
+                  <td class="py-3.5 pl-4 text-right"><a href="../analysis-results/ExplainableAnalysisResults.html" class="font-label text-label-md text-primary hover:underline">Inspect</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    function toggleSidebar(open) {
+      const sidebar = document.getElementById('app-sidebar');
+      const backdrop = document.getElementById('sidebar-backdrop');
+      sidebar.classList.toggle('-translate-x-full', !open);
+      backdrop.classList.toggle('hidden', !open);
+    }
+  </script>
+
+
+</body></html>

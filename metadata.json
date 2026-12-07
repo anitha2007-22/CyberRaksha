@@ -1,0 +1,6 @@
+{
+  "name": "CyberRaksha",
+  "description": "Decode the Threat. Understand the Risk. Act Safely. Multilingual digital safety and 5-stage Scam Journey Intelligence platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

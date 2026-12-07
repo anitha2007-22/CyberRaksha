@@ -1,0 +1,290 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — CyberRaksha</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="76815f4f5de254f8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#00677F',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#00D1FF',
+        'on-primary-container': '#002B36',
+        'secondary': '#006B5F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#CCFBF1',
+        'on-secondary-container': '#004D40',
+        'tertiary': '#92400E',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FEF3C7',
+        'on-tertiary-container': '#78350F',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#991B1B',
+        'success': '#0F766E',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'danger': '#B91C1C',
+        'on-danger': '#FFFFFF',
+        'background': '#F8FAFC',
+        'on-background': '#0F172A',
+        'surface': '#F8FAFC',
+        'surface-dim': '#E2E8F0',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#FFFFFF',
+        'surface-container-high': '#E2E8F0',
+        'surface-container-highest': '#CBD5E1',
+        'on-surface': '#0F172A',
+        'surface-variant': '#E2E8F0',
+        'on-surface-variant': '#334155',
+        'outline': '#475569',
+        'outline-variant': '#CBD5E1',
+        'inverse-surface': '#0F172A',
+        'inverse-on-surface': '#F8FAFC',
+        'inverse-primary': '#4CD6FF',
+        'shadow': '#0F172A',
+        'scrim': '#0F172A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.96px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.64px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.72px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.56px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.42px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.22px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen grid grid-cols-1 lg:grid-cols-12">
+    <!-- Left Split: Cybersecurity Illustration & Privacy Messaging -->
+    <div class="lg:col-span-6 bg-surface-dim border-b lg:border-b-0 lg:border-r border-outline-variant p-8 lg:p-12 flex flex-col justify-between gap-8">
+      <a href="../landing-page/LandingPage.html" class="inline-flex items-center gap-3 self-start">
+        <div class="w-9 h-9 rounded bg-primary-container text-on-primary-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">shield_lock</span>
+        </div>
+        <span class="font-headline text-title-lg text-on-surface">CyberRaksha</span>
+      </a>
+
+      <div class="max-w-lg mx-auto w-full flex flex-col gap-6">
+        <div class="rounded-lg overflow-hidden border border-outline-variant bg-surface-container-lowest">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBPRgP8otp44lt_VmCrGsohkdscUwxA-OVYXKaSEbrxToVKpSJwbIGfr0rbz9giItO7cuJYa21Fhb8hH5pg8BwihjD3oN29jjw9i_sqzOB7GZphn8DeJQ9zd7-H0tWYh9E059SuaqJogDBP7Q10HhvW9GjP2zTZk6XCQChqKtrvMVfLx97FPIL3mwqvY3ldBG9THvvGi-e204p3sSWUj3fgVncnkwVUgDrmQAe0KWKJHKydDPKSw2UL0w" alt="CyberRaksha geometric shield protecting message nodes" class="w-full h-72 object-cover" data-stitch-original-src="b0f641e6c5e29912===../../images/auth_cyber_shield.jpg">
+        </div>
+        <div class="flex flex-col gap-2">
+          <h1 class="font-headline text-headline-lg text-on-surface">Decode the Threat. Understand the Risk.</h1>
+          <p class="font-body text-body-md text-on-surface-variant">Access your Scam Journey workspace, saved incident cases, and multilingual analysis history in one private dashboard.</p>
+        </div>
+      </div>
+
+      <div class="bg-surface-container border border-outline-variant rounded-md p-4 flex items-start gap-3">
+        <span class="material-symbols-outlined text-secondary shrink-0" aria-hidden="true">lock</span>
+        <p class="font-body text-body-sm text-on-surface-variant">
+          Privacy commitment: CyberRaksha never asks for banking PINs, OTPs, or financial passwords. Stored analyses remain under your direct control.
+        </p>
+      </div>
+    </div>
+
+    <!-- Right Split: Login & Sign Up Form -->
+    <div class="lg:col-span-6 flex items-center justify-center p-6 sm:p-12">
+      <div class="w-full max-w-md bg-surface-container border border-outline-variant rounded-lg p-6 sm:p-8 flex flex-col gap-6">
+        <!-- Tabs -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+          <div role="tablist" aria-label="Authentication mode" class="grid grid-cols-2 p-1 rounded bg-surface-container-low border border-outline-variant gap-1">
+            <button role="tab" id="tab-login" aria-selected="true" aria-controls="panel-auth" tabindex="0" onclick="switchAuthTab(&#39;login&#39;)" class="px-4 py-2 rounded-sm bg-primary-container text-on-primary-container font-label text-label-lg transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Login</span>
+            </button>
+            <button role="tab" id="tab-signup" aria-selected="false" aria-controls="panel-auth" tabindex="-1" onclick="switchAuthTab(&#39;signup&#39;)" class="px-4 py-2 rounded-sm text-on-surface-variant font-label text-label-lg hover:text-on-surface transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Sign Up</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="panel-auth" role="tabpanel" aria-labelledby="tab-login" class="flex flex-col gap-5">
+          <div>
+            <h2 id="auth-heading" class="font-headline text-headline-md text-on-surface">Welcome back</h2>
+            <p id="auth-sub" class="font-body text-body-sm text-on-surface-variant mt-1">Sign in to continue to your CyberRaksha safety workspace.</p>
+          </div>
+
+          <form id="auth-form" onsubmit="handleAuthSubmit(event)" novalidate class="flex flex-col gap-4">
+            <!-- Full Name (Sign Up only) -->
+            <div id="fullname-group" class="hidden">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Full name</span>
+                <input id="fullname-input" type="text" placeholder="Ananya Krishnan" class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md placeholder:text-outline focus:border-primary-container focus:ring-1 focus:ring-primary-container focus:outline-none">
+                <span id="fullname-error" role="alert" class="hidden font-body text-body-sm text-error">Please enter your full name.</span>
+              </label>
+            </div>
+
+            <!-- Email -->
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Email address</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined absolute left-3 text-outline pointer-events-none" aria-hidden="true">mail</span>
+                <input id="email-input" type="email" value="ananya@cyberraksha.in" placeholder="you@domain.com" inputmode="email" class="w-full pl-10 pr-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md placeholder:text-outline focus:border-primary-container focus:ring-1 focus:ring-primary-container focus:outline-none">
+              </div>
+              <span id="email-error" role="alert" class="hidden font-body text-body-sm text-error">Enter a valid email address (e.g. name@domain.com).</span>
+            </label>
+
+            <!-- Password -->
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center justify-between">
+                <label for="password-input" class="font-label text-label-md text-on-surface">Password</label>
+                <button type="button" onclick="showForgotNotice()" class="font-label text-label-sm text-primary hover:underline">Forgot password?</button>
+              </div>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined absolute left-3 text-outline pointer-events-none" aria-hidden="true">key</span>
+                <input id="password-input" type="password" value="CyberSafe#2026" autocomplete="current-password" placeholder="Minimum 8 characters" class="w-full pl-10 pr-11 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md placeholder:text-outline focus:border-primary-container focus:ring-1 focus:ring-primary-container focus:outline-none">
+                <button type="button" onclick="togglePassword()" aria-label="Toggle password visibility" class="absolute right-3 text-outline hover:text-primary">
+                  <span id="pw-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">visibility</span>
+                </button>
+              </div>
+              <span id="password-error" role="alert" class="hidden font-body text-body-sm text-error">Password must be at least 8 characters long.</span>
+            </div>
+
+            <div id="auth-feedback" class="hidden rounded p-3 bg-surface-container-high border border-secondary text-body-sm text-secondary"></div>
+
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-primary-container text-on-primary-container font-label text-label-lg hover:bg-primary transition-colors duration-state-change">
+              <span id="submit-label" data-design-text-token="label-lg">Sign In to Workspace</span>
+            </button>
+          </form>
+
+          <div class="relative flex items-center py-1">
+            <div class="flex-grow border-t border-outline-variant"></div>
+            <span class="shrink mx-3 font-label text-label-sm text-outline">OR</span>
+            <div class="flex-grow border-t border-outline-variant"></div>
+          </div>
+
+          <a href="../main-dashboard/MainDashboard.html" class="w-full inline-flex items-center justify-center gap-3 px-5 py-2.5 rounded bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-lg hover:border-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">account_circle</span>
+            <span>Continue with Google</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let authMode = 'login';
+    function switchAuthTab(mode) {
+      authMode = mode;
+      const isSignup = mode === 'signup';
+      document.getElementById('fullname-group').classList.toggle('hidden', !isSignup);
+      document.getElementById('auth-heading').textContent = isSignup ? 'Create your account' : 'Welcome back';
+      document.getElementById('auth-sub').textContent = isSignup ? 'Set up a private workspace for scam analysis and case tracking.' : 'Sign in to continue to your CyberRaksha safety workspace.';
+      document.getElementById('submit-label').textContent = isSignup ? 'Create Account' : 'Sign In to Workspace';
+
+      const loginBtn = document.getElementById('tab-login');
+      const signupBtn = document.getElementById('tab-signup');
+      loginBtn.setAttribute('aria-selected', String(!isSignup));
+      signupBtn.setAttribute('aria-selected', String(isSignup));
+      loginBtn.className = !isSignup
+        ? 'px-4 py-2 rounded-sm bg-primary-container text-on-primary-container font-label text-label-lg transition-colors duration-state-change'
+        : 'px-4 py-2 rounded-sm text-on-surface-variant font-label text-label-lg hover:text-on-surface transition-colors duration-state-change';
+      signupBtn.className = isSignup
+        ? 'px-4 py-2 rounded-sm bg-primary-container text-on-primary-container font-label text-label-lg transition-colors duration-state-change'
+        : 'px-4 py-2 rounded-sm text-on-surface-variant font-label text-label-lg hover:text-on-surface transition-colors duration-state-change';
+    }
+
+    function togglePassword() {
+      const input = document.getElementById('password-input');
+      const icon = document.getElementById('pw-icon');
+      const isHidden = input.type === 'password';
+      input.type = isHidden ? 'text' : 'password';
+      icon.textContent = isHidden ? 'visibility_off' : 'visibility';
+    }
+
+    function showForgotNotice() {
+      const fb = document.getElementById('auth-feedback');
+      fb.textContent = 'Prototype notice: Password reset links are simulated in this UI preview.';
+      fb.classList.remove('hidden');
+    }
+
+    function handleAuthSubmit(e) {
+      e.preventDefault();
+      const email = document.getElementById('email-input').value.trim();
+      const pw = document.getElementById('password-input').value;
+      const full = document.getElementById('fullname-input').value.trim();
+      let valid = true;
+
+      const emailErr = document.getElementById('email-error');
+      const pwErr = document.getElementById('password-error');
+      const fullErr = document.getElementById('fullname-error');
+
+      if (!email.includes('@')) { emailErr.classList.remove('hidden'); valid = false; } else { emailErr.classList.add('hidden'); }
+      if (pw.length < 8) { pwErr.classList.remove('hidden'); valid = false; } else { pwErr.classList.add('hidden'); }
+      if (authMode === 'signup' && full.length < 2) { fullErr.classList.remove('hidden'); valid = false; } else { fullErr.classList.add('hidden'); }
+
+      if (valid) {
+        window.location.href = '../main-dashboard/MainDashboard.html';
+      }
+    }
+  </script>
+
+
+</body></html>
