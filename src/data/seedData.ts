@@ -7,8 +7,7 @@ import {
   UserSettings,
 } from '../types';
 
-export const AUTH_SHIELD_IMAGE_URL =
-  'https://lh3.googleusercontent.com/aida/ALJJyrBPRgP8otp44lt_VmCrGsohkdscUwxA-OVYXKaSEbrxToVKpSJwbIGfr0rbz9giItO7cuJYa21Fhb8hH5pg8BwihjD3oN29jjw9i_sqzOB7GZphn8DeJQ9zd7-H0tWYh9E059SuaqJogDBP7Q10HhvW9GjP2zTZk6XCQChqKtrvMVfLx97FPIL3mwqvY3ldBG9THvvGi-e204p3sSWUj3fgVncnkwVUgDrmQAe0KWKJHKydDPKSw2UL0w';
+export const AUTH_SHIELD_IMAGE_URL = '/assets/aistudio/image_fedc7af8.png';
 
 export const SAMPLE_OCR_IMAGE_URL =
   'https://lh3.googleusercontent.com/aida/ALJJyrBh9zl2uzI6qm8jt4Cj7xbH-1haYzHBDRM4F-L1lEkrQIlutD4KMMLgBspOStU9wLsaFdvdsJ8pr8jHi0OYqojZzE1f8ESIcoVNbjPHpSku0y-IKUtqu5vgEVdWoJhu3W7n4mQmVMv4aV86wDNKuk4KgsdD6inA23c8HpI9GBdZibJF6rMdgVlBCHRpy9AYyrlFb6PeauT1ORecD6TSiUidHy2BUnlFCuJNONJmOkYjFiAsB5OHxeA';

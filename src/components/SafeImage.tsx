@@ -4,6 +4,7 @@ interface SafeImageProps {
   src: string;
   alt: string;
   className?: string;
+  style?: React.CSSProperties;
   fallbackTitle?: string;
   fallbackIcon?: string;
 }
@@ -12,6 +13,7 @@ export const SafeImage: React.FC<SafeImageProps> = ({
   src,
   alt,
   className = '',
+  style,
   fallbackTitle = 'CyberRaksha Visual Preview',
   fallbackIcon = 'shield_lock',
 }) => {
@@ -22,6 +24,7 @@ export const SafeImage: React.FC<SafeImageProps> = ({
       <div
         role="img"
         aria-label={alt}
+        style={style}
         className={`flex flex-col items-center justify-center gap-3 bg-surface-container-low border border-outline-variant text-on-surface-variant p-6 ${className}`}
       >
         <div className="w-12 h-12 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center">
@@ -38,6 +41,7 @@ export const SafeImage: React.FC<SafeImageProps> = ({
     <img
       src={src}
       alt={alt}
+      style={style}
       referrerPolicy="no-referrer"
       onError={() => setFailed(true)}
       className={className}

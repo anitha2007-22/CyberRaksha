@@ -11,24 +11,50 @@ export const AuthPage: React.FC = () => {
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
   const [forgotNotice, setForgotNotice] = useState(false);
+  const [serverError, setServerError] = useState<string | null>(null);
+  const [isLoading, setIsLoading] = useState(false);
   const [errors, setErrors] = useState<{ fullName?: boolean; email?: boolean; password?: boolean }>({});
 
   const isSignup = authMode === 'signup';
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    setServerError(null);
     const nextErrors: { fullName?: boolean; email?: boolean; password?: boolean } = {};
     if (!email.trim().includes('@')) nextErrors.email = true;
     if (password.length < 8) nextErrors.password = true;
     if (isSignup && fullName.trim().length < 2) nextErrors.fullName = true;
 
     setErrors(nextErrors);
-    if (Object.keys(nextErrors).length === 0) {
+    if (Object.keys(nextErrors).length > 0) return;
+
+    setIsLoading(true);
+    try {
+      const endpoint = isSignup ? '/api/auth/signup' : '/api/auth/login';
+      const body = isSignup
+        ? { name: fullName, email: email.trim(), password }
+        : { email: email.trim(), password };
+
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body),
+      });
+
+      const data = await res.json();
+      if (!res.ok) {
+        throw new Error(data.error || 'Authentication failed.');
+      }
+
       updateSettings({
-        fullName: isSignup && fullName.trim() ? fullName.trim() : email.split('@')[0] || 'User',
-        email: email.trim(),
+        fullName: data.user?.name || email.split('@')[0],
+        email: data.user?.email || email.trim(),
       });
       navigate('dashboard');
+    } catch (err) {
+      setServerError(err instanceof Error ? err.message : 'Authentication failed.');
+    } finally {
+      setIsLoading(false);
     }
   };
 
@@ -50,11 +76,18 @@ export const AuthPage: React.FC = () => {
         </button>
 
         <div className="max-w-lg mx-auto w-full flex flex-col gap-6">
-          <div className="rounded-lg overflow-hidden border border-outline-variant bg-surface-container-lowest">
+          <div className="rounded-lg overflow-hidden border border-outline-variant bg-surface-container-lowest shadow-sm relative w-full h-72 sm:h-84">
             <SafeImage
               src={AUTH_SHIELD_IMAGE_URL}
-              alt="CyberRaksha geometric shield protecting message nodes"
-              className="w-full h-72 object-cover"
+              alt="CyberRaksha digital raksha squad shield"
+              style={{
+                width: '100%',
+                height: '100%',
+                objectFit: 'cover',
+                objectPosition: 'center',
+                display: 'block',
+                borderRadius: 'inherit',
+              }}
               fallbackTitle="CyberRaksha Shield Architecture"
               fallbackIcon="shield_lock"
             />
@@ -97,6 +130,7 @@ export const AuthPage: React.FC = () => {
               onClick={() => {
                 setAuthMode('login');
                 setErrors({});
+                setServerError(null);
               }}
               className={
                 !isSignup
@@ -113,6 +147,7 @@ export const AuthPage: React.FC = () => {
               onClick={() => {
                 setAuthMode('signup');
                 setErrors({});
+                setServerError(null);
               }}
               className={
                 isSignup
@@ -137,6 +172,15 @@ export const AuthPage: React.FC = () => {
             </div>
 
             <form onSubmit={handleSubmit} noValidate className="flex flex-col gap-4">
+              {serverError && (
+                <div
+                  role="alert"
+                  className="rounded p-3 bg-error-container border border-danger text-body-sm text-on-error-container font-medium"
+                >
+                  {serverError}
+                </div>
+              )}
+
               {isSignup && (
                 <label className="flex flex-col gap-1.5">
                   <span className="font-label text-label-md text-on-surface">Full name</span>
@@ -236,9 +280,10 @@ export const AuthPage: React.FC = () => {
 
               <button
                 type="submit"
-                className="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-primary-container text-on-primary-container font-label text-label-lg hover:bg-primary hover:text-on-primary transition-colors duration-state-change"
+                disabled={isLoading}
+                className="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-primary-container text-on-primary-container font-label text-label-lg hover:bg-primary hover:text-on-primary transition-colors duration-state-change disabled:opacity-60"
               >
-                <span>{isSignup ? 'Create Account' : 'Sign In to Workspace'}</span>
+                <span>{isLoading ? 'Processing...' : isSignup ? 'Create Account' : 'Sign In to Workspace'}</span>
               </button>
             </form>
 
@@ -256,7 +301,7 @@ export const AuthPage: React.FC = () => {
               <span className="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">
                 account_circle
               </span>
-              <span>Continue with Google</span>
+              <span>Continue as Guest / Demo</span>
             </button>
           </div>
         </div>

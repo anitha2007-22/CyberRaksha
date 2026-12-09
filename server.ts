@@ -3,6 +3,7 @@ import express from 'express';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import bcrypt from 'bcryptjs';
 import { GoogleGenAI, Type } from '@google/genai';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -484,6 +485,111 @@ Timeline: ${JSON.stringify(timeline || [])}`,
     res.json({ summary: (response.text ?? '').trim() });
   } catch (err) {
     res.json({ summary: `Incident: Case Report | Status: Open | Verified via CyberRaksha` });
+  }
+});
+
+const USERS_FILE = path.join(__dirname, 'data', 'users.json');
+if (!fs.existsSync(path.dirname(USERS_FILE))) {
+  fs.mkdirSync(path.dirname(USERS_FILE), { recursive: true });
+}
+if (!fs.existsSync(USERS_FILE)) {
+  fs.writeFileSync(USERS_FILE, JSON.stringify([], null, 2));
+}
+
+function readUsers() {
+  try {
+    const data = fs.readFileSync(USERS_FILE, 'utf-8');
+    return JSON.parse(data);
+  } catch {
+    return [];
+  }
+}
+
+function writeUsers(users: Array<any>) {
+  fs.writeFileSync(USERS_FILE, JSON.stringify(users, null, 2));
+}
+
+app.post('/api/auth/signup', async (req, res) => {
+  try {
+    const { name, email, password } = req.body as { name?: string; email?: string; password?: string };
+
+    if (!email || !email.trim().includes('@')) {
+      res.status(400).json({ error: 'Please provide a valid email address.' });
+      return;
+    }
+    if (!password || password.length < 8) {
+      res.status(400).json({ error: 'Password must be at least 8 characters long.' });
+      return;
+    }
+    if (!name || name.trim().length < 2) {
+      res.status(400).json({ error: 'Please enter your full name.' });
+      return;
+    }
+
+    const normalizedEmail = email.trim().toLowerCase();
+    const users = readUsers();
+
+    const existing = users.find((u: any) => u.email === normalizedEmail);
+    if (existing) {
+      res.status(400).json({ error: 'This email is already registered. Please log in.' });
+      return;
+    }
+
+    const salt = await bcrypt.genSalt(10);
+    const passwordHash = await bcrypt.hash(password, salt);
+
+    const newUser = {
+      id: `usr_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+      name: name.trim(),
+      email: normalizedEmail,
+      passwordHash,
+      createdAt: new Date().toISOString(),
+    };
+
+    users.push(newUser);
+    writeUsers(users);
+
+    res.json({
+      success: true,
+      user: { id: newUser.id, name: newUser.name, email: newUser.email },
+    });
+  } catch (err) {
+    const message = err instanceof Error ? err.message : 'Sign up failed.';
+    res.status(500).json({ error: message });
+  }
+});
+
+app.post('/api/auth/login', async (req, res) => {
+  try {
+    const { email, password } = req.body as { email?: string; password?: string };
+
+    if (!email || !email.trim().includes('@') || !password) {
+      res.status(400).json({ error: 'Please provide a valid email and password.' });
+      return;
+    }
+
+    const normalizedEmail = email.trim().toLowerCase();
+    const users = readUsers();
+
+    const user = users.find((u: any) => u.email === normalizedEmail);
+    if (!user) {
+      res.status(400).json({ error: 'Invalid email or password.' });
+      return;
+    }
+
+    const isMatch = await bcrypt.compare(password, user.passwordHash);
+    if (!isMatch) {
+      res.status(400).json({ error: 'Invalid email or password.' });
+      return;
+    }
+
+    res.json({
+      success: true,
+      user: { id: user.id, name: user.name, email: user.email },
+    });
+  } catch (err) {
+    const message = err instanceof Error ? err.message : 'Login failed.';
+    res.status(500).json({ error: message });
   }
 });
 
